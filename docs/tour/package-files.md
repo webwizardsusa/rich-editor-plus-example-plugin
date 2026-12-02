@@ -14,7 +14,7 @@ package discovery:
     "name": "webwizardsusa/rich-editor-plus-example-plugin",
     "require": {
         "php": "^8.3",
-        "webwizardsusa/filament-rich-editor-plus": "^0.1.0 || ^0.2.0 || dev-main",
+        "webwizardsusa/filament-rich-editor-plus": "^0.1.0 || ^0.2.0 || ^0.7.0 || dev-main",
         "spatie/laravel-package-tools": "^1.92"
     },
     "autoload": {
