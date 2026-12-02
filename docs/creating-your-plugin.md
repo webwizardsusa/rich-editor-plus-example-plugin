@@ -37,7 +37,7 @@ In `composer.json`:
   `Acme\\RichEditorPlusHighlight\\`. Do the same for `autoload-dev` (the tests namespace).
 - `extra.laravel.providers`: point it at your renamed service provider.
 - `require`: keep `webwizardsusa/filament-rich-editor-plus`, with a constraint naming the editor versions you build
-  and test against. The example's `^0.1.0 || ^0.2.0 || dev-main` is a fair start; drop `dev-main` if your package
+  and test against. The example's `^0.1.0 || ^0.2.0 || ^0.7.0 || dev-main` is a fair start; drop `dev-main` if your package
   isn't developed in the editor's workbench.
 
 Then change the `namespace` and `use` lines in every file under `src/` and `tests/`, and rename
